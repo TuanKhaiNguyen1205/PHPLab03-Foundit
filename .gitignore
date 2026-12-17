@@ -1,0 +1,5 @@
+config.php
+uploads/items/*
+uploads/avatars/*
+!uploads/items/.gitkeep
+!uploads/avatars/.gitkeep
